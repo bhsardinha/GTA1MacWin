@@ -1,0 +1,2 @@
+OpenAL32.dll is OpenAL Soft (LGPL 2), built unmodified from https://github.com/kcat/openal-soft commit 7691c238c8b80a223c27cabc99fd02e6a542217e.
+Its source is at that address; replacing OpenAL32.dll with another build of OpenAL Soft is allowed.
