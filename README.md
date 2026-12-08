@@ -77,15 +77,19 @@ Mais: 6.092 citações de endereços do original espalhadas pelo código do port
 
 ### Download
 
-Versão atual: **1.0.1**, na página de [Releases](https://github.com/bhsardinha/GTA1MacWin/releases/latest)
+Versão atual: **1.0.2**, na página de [Releases](https://github.com/bhsardinha/GTA1MacWin/releases/latest)
 
 | Sistema | Arquivo |
 |---|---|
-| macOS 10.9 ou mais novo, Intel e Apple Silicon | [`GTA1-1.0.1-macOS.pkg`](https://github.com/bhsardinha/GTA1MacWin/releases/latest/download/GTA1-1.0.1-macOS.pkg) |
-| Windows 7 SP1 a 11, x64 e ARM64 | [`GTA1-1.0.1-Windows-Setup.exe`](https://github.com/bhsardinha/GTA1MacWin/releases/latest/download/GTA1-1.0.1-Windows-Setup.exe) (instalador) |
-| Windows sem instalar | [`GTA1-1.0.1-Windows-x64.zip`](https://github.com/bhsardinha/GTA1MacWin/releases/latest/download/GTA1-1.0.1-Windows-x64.zip) ou [`GTA1-1.0.1-Windows-ARM64.zip`](https://github.com/bhsardinha/GTA1MacWin/releases/latest/download/GTA1-1.0.1-Windows-ARM64.zip) (descompacte onde quiser e abra o `gta.exe`) |
+| macOS 10.9 ou mais novo, Intel e Apple Silicon | [`GTA1-1.0.2-macOS.pkg`](https://github.com/bhsardinha/GTA1MacWin/releases/latest/download/GTA1-1.0.2-macOS.pkg) |
+| Windows 7 SP1 a 11, x64 e ARM64 | [`GTA1-1.0.2-Windows-Setup.exe`](https://github.com/bhsardinha/GTA1MacWin/releases/latest/download/GTA1-1.0.2-Windows-Setup.exe) (instalador) |
+| Windows sem instalar | [`GTA1-1.0.2-Windows-x64.zip`](https://github.com/bhsardinha/GTA1MacWin/releases/latest/download/GTA1-1.0.2-Windows-x64.zip) ou [`GTA1-1.0.2-Windows-ARM64.zip`](https://github.com/bhsardinha/GTA1MacWin/releases/latest/download/GTA1-1.0.2-Windows-ARM64.zip) (descompacte onde quiser e abra o `gta.exe`) |
 
-**Novidades na 1.0.1**
+**Novidades na 1.0.2**
+
+- A imagem não se corta mais (tearing) com o VSync ligado em Macs com placa de vídeo sem Metal, como a Intel HD 4000 no High Sierra: na 1.0.2 a tela se partia a cerca de um terço da altura, em janela e em tela cheia.
+
+Esta versão substitui a 1.0.1 e traz também as novidades dela:
 
 - Os policiais não morrem mais ao encostar na quina da própria viatura parada: sobem nela como os outros pedestres e continuam a perseguição (um bug do original).
 - As regras do jogo leem sempre a posição do ciclo, nunca a desenhada: o jogo não depende mais da taxa de quadros, e o jogo em rede fica mais estável.
@@ -103,12 +107,12 @@ As músicas vêm das faixas de áudio do CD (convertidas na cópia). Sem elas o 
 ### Instalação
 
 **Mac**
-1. Abra o `GTA1-1.0.1-macOS.pkg`. O pacote não é assinado: se o macOS recusar, clique com o botão direito e escolha **Abrir**, ou permita em **Ajustes do Sistema > Privacidade e Segurança**.
+1. Abra o `GTA1-1.0.2-macOS.pkg`. O pacote não é assinado: se o macOS recusar, clique com o botão direito e escolha **Abrir**, ou permita em **Ajustes do Sistema > Privacidade e Segurança**.
 2. Na tela **Dados do jogo**, escolha o **idioma** (Português do Brasil, ou English para o texto original) e o CD, a imagem ou a pasta de uma cópia instalada.
 3. O jogo vai para **Aplicativos**. Dados, músicas, ajustes e jogos salvos ficam em `~/Library/Application Support/Grand Theft Auto`.
 
 **Windows**
-1. Rode o `GTA1-1.0.1-Windows-Setup.exe`. O SmartScreen pode avisar de editor desconhecido: escolha **Mais informações > Executar assim mesmo**.
+1. Rode o `GTA1-1.0.2-Windows-Setup.exe`. O SmartScreen pode avisar de editor desconhecido: escolha **Mais informações > Executar assim mesmo**.
 2. Na primeira abertura, escolha o **idioma** (Português do Brasil, ou English para o texto original) e o CD, a imagem ou a pasta de uma cópia instalada; uma janela mostra o progresso da cópia.
 3. Tudo (dados do jogo, músicas, ajustes, jogos salvos) fica na própria pasta do jogo, como no original.
 
@@ -135,7 +139,7 @@ Em placas de vídeo mais antigas, baixar `r_multisample` para `2` ou `0` e desli
 
 ### Jogo em rede
 
-O jogo em rede está **implementado, mas ainda de forma precária**. Foi testado e funciona **entre Mac e Windows**, desde que todos usem **a mesma versão** (hoje, a 1.0.1): versões diferentes recusam a conexão. Ainda tem bugs.
+O jogo em rede está **implementado, mas ainda de forma precária**. Foi testado e funciona **entre Mac e Windows**, desde que todos usem **a mesma versão** (hoje, a 1.0.2): versões diferentes recusam a conexão. Ainda tem bugs.
 
 ### Limitações conhecidas
 
@@ -221,15 +225,19 @@ Plus: 6,092 citations of original addresses across the port's code (1,818 differ
 
 ### Download
 
-Latest version: **1.0.1**, on the [Releases](https://github.com/bhsardinha/GTA1MacWin/releases/latest) page
+Latest version: **1.0.2**, on the [Releases](https://github.com/bhsardinha/GTA1MacWin/releases/latest) page
 
 | System | File |
 |---|---|
-| macOS 10.9 or later, Intel and Apple Silicon | [`GTA1-1.0.1-macOS.pkg`](https://github.com/bhsardinha/GTA1MacWin/releases/latest/download/GTA1-1.0.1-macOS.pkg) |
-| Windows 7 SP1 to 11, x64 and ARM64 | [`GTA1-1.0.1-Windows-Setup.exe`](https://github.com/bhsardinha/GTA1MacWin/releases/latest/download/GTA1-1.0.1-Windows-Setup.exe) (installer) |
-| Windows without installing | [`GTA1-1.0.1-Windows-x64.zip`](https://github.com/bhsardinha/GTA1MacWin/releases/latest/download/GTA1-1.0.1-Windows-x64.zip) or [`GTA1-1.0.1-Windows-ARM64.zip`](https://github.com/bhsardinha/GTA1MacWin/releases/latest/download/GTA1-1.0.1-Windows-ARM64.zip) (unpack anywhere and run `gta.exe`) |
+| macOS 10.9 or later, Intel and Apple Silicon | [`GTA1-1.0.2-macOS.pkg`](https://github.com/bhsardinha/GTA1MacWin/releases/latest/download/GTA1-1.0.2-macOS.pkg) |
+| Windows 7 SP1 to 11, x64 and ARM64 | [`GTA1-1.0.2-Windows-Setup.exe`](https://github.com/bhsardinha/GTA1MacWin/releases/latest/download/GTA1-1.0.2-Windows-Setup.exe) (installer) |
+| Windows without installing | [`GTA1-1.0.2-Windows-x64.zip`](https://github.com/bhsardinha/GTA1MacWin/releases/latest/download/GTA1-1.0.2-Windows-x64.zip) or [`GTA1-1.0.2-Windows-ARM64.zip`](https://github.com/bhsardinha/GTA1MacWin/releases/latest/download/GTA1-1.0.2-Windows-ARM64.zip) (unpack anywhere and run `gta.exe`) |
 
-**What's new in 1.0.1**
+**What's new in 1.0.2**
+
+- No more picture tearing with VSync on, on Macs with a non-Metal graphics card such as the Intel HD 4000 on High Sierra: in 1.0.2 the screen split about a third of the way down, in a window and fullscreen.
+
+This version replaces 1.0.1 and also brings its changes:
 
 - Police officers no longer die when they brush the corner of their own parked car: they climb over it like other pedestrians and keep chasing (a bug of the original).
 - The game's rules always read the cycle's positions, never the drawn ones: the game no longer depends on the frame rate, and the network game is steadier.
@@ -247,12 +255,12 @@ The music comes from the CD's audio tracks (converted during the copy). Without 
 ### Installing
 
 **Mac**
-1. Open `GTA1-1.0.1-macOS.pkg`. The package is not signed: if macOS refuses to open it, right-click it and choose **Open**, or allow it under **System Settings > Privacy & Security**.
+1. Open `GTA1-1.0.2-macOS.pkg`. The package is not signed: if macOS refuses to open it, right-click it and choose **Open**, or allow it under **System Settings > Privacy & Security**.
 2. On the **Game data** screen, choose the **language** (English for the original text, or Brazilian Portuguese) and the CD, its image or an installed copy's folder.
 3. The game goes to **Applications**. Your data, music, settings and saves live in `~/Library/Application Support/Grand Theft Auto`.
 
 **Windows**
-1. Run `GTA1-1.0.1-Windows-Setup.exe`. Windows SmartScreen may warn about an unknown publisher: choose **More info > Run anyway**.
+1. Run `GTA1-1.0.2-Windows-Setup.exe`. Windows SmartScreen may warn about an unknown publisher: choose **More info > Run anyway**.
 2. On the first launch, choose the **language** (English for the original text, or Brazilian Portuguese) and the CD, its image or an installed copy's folder; a progress window shows the copy.
 3. Everything (game data, music, settings, saves) stays in the game's own folder, as with the original.
 
@@ -279,7 +287,7 @@ On older graphics chips, lowering `r_multisample` to `2` or `0` and turning `r_t
 
 ### Network game
 
-The network game is **implemented, but still rough**. It has been tested and works **between Mac and Windows**, as long as everyone runs **the same version** (currently 1.0.1): different versions refuse to connect. It still has bugs.
+The network game is **implemented, but still rough**. It has been tested and works **between Mac and Windows**, as long as everyone runs **the same version** (currently 1.0.2): different versions refuse to connect. It still has bugs.
 
 ### Known limits
 
