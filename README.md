@@ -77,15 +77,25 @@ Mais: 6.092 citações de endereços do original espalhadas pelo código do port
 
 ### Download
 
-Versão atual: **1.0.5**, na página de [Releases](https://github.com/bhsardinha/GTA1MacWin/releases/latest)
+Versão atual: **1.0.6**, na página de [Releases](https://github.com/bhsardinha/GTA1MacWin/releases/latest)
 
 | Sistema | Arquivo |
 |---|---|
-| macOS 10.9 ou mais novo, Intel e Apple Silicon | [`GTA1-1.0.5-macOS.pkg`](https://github.com/bhsardinha/GTA1MacWin/releases/latest/download/GTA1-1.0.5-macOS.pkg) |
-| Windows 7 SP1 a 11, x64 e ARM64 | [`GTA1-1.0.5-Windows-Setup.exe`](https://github.com/bhsardinha/GTA1MacWin/releases/latest/download/GTA1-1.0.5-Windows-Setup.exe) (instalador) |
-| Windows sem instalar | [`GTA1-1.0.5-Windows-x64.zip`](https://github.com/bhsardinha/GTA1MacWin/releases/latest/download/GTA1-1.0.5-Windows-x64.zip) ou [`GTA1-1.0.5-Windows-ARM64.zip`](https://github.com/bhsardinha/GTA1MacWin/releases/latest/download/GTA1-1.0.5-Windows-ARM64.zip) (descompacte onde quiser e abra o `gta.exe`) |
+| macOS 10.9 ou mais novo, Intel e Apple Silicon | [`GTA1-1.0.6-macOS.pkg`](https://github.com/bhsardinha/GTA1MacWin/releases/latest/download/GTA1-1.0.6-macOS.pkg) |
+| Windows 7 SP1 a 11, x64 e ARM64 | [`GTA1-1.0.6-Windows-Setup.exe`](https://github.com/bhsardinha/GTA1MacWin/releases/latest/download/GTA1-1.0.6-Windows-Setup.exe) (instalador) |
+| Windows sem instalar | [`GTA1-1.0.6-Windows-x64.zip`](https://github.com/bhsardinha/GTA1MacWin/releases/latest/download/GTA1-1.0.6-Windows-x64.zip) ou [`GTA1-1.0.6-Windows-ARM64.zip`](https://github.com/bhsardinha/GTA1MacWin/releases/latest/download/GTA1-1.0.6-Windows-ARM64.zip) (descompacte onde quiser e abra o `gta.exe`) |
 
-**Novidades na 1.0.5**
+**Novidades na 1.0.6**
+
+- **Jogo em rede refeito:** um relógio único para todas as máquinas, com o host como referência. Cada computador desenha na sua própria taxa de quadros (180 fps num, 60 no outro) sem que um espere o outro; um jogador com lag só atrasa a si mesmo e se reposiciona quando volta. Testado por bastante tempo com três máquinas, Mac e Windows.
+- **Sala de jogo (lobby):** Criar jogo, Procurar jogos e Entrar por endereço; os jogos da rede aparecem na hora, e a sala mostra o sistema, a latência e a versão de cada jogador e as regras do host.
+- **Queda de conexão sem travar:** depois de 1 segundo aparece "Esperando…" ou "sem sinal"; aos 8 segundos o jogador sai e os outros continuam jogando.
+- **Mundos sempre iguais:** várias correções de sincronia entre Mac e Windows, inclusive numa segunda partida sem fechar o jogo.
+- **Sons no jogo em rede:** cada máquina ouve o mundo a partir do seu próprio jogador (motor e pneus dos convidados voltam a tocar).
+- **Gráfico de rede** com a latência real de cada jogador; **G** reduz o gráfico de quadros a só o fps.
+- O Enter do teclado numérico funciona como Enter; sem ponteiro do mouse sobre o jogo em tela cheia; a versão aparece no canto do menu principal.
+
+Esta versão substitui a 1.0.5 e traz também as novidades dela:
 
 - **Taxa de quadros** no lugar do VSync: a do monitor (padrão) ou metade, um terço, um quarto dela, sempre sem cortar a imagem; o movimento da câmera volta a ser suave em Macs antigos e em monitores de 144/180 Hz.
 - **Menu de opções reorganizado:** Configurações de vídeo (com perfis Baixo, Médio e Alto), Configurações de áudio, Idioma (muda na hora), Velocidade do texto, Tamanho do HUD e Extras; ao sair com mudanças, o jogo pergunta se salva. Multiplayer ganhou seu próprio submenu.
@@ -96,8 +106,6 @@ Versão atual: **1.0.5**, na página de [Releases](https://github.com/bhsardinha
 - **Câmera e respawn:** ao morrer afogado ou ser preso, a câmera fica no lugar certo e o hospital/delegacia é o mais próximo de onde aconteceu.
 - O jogador não aparece mais por cima do carro na primeira vez que entra nele; o corpo fica por cima da poça de sangue.
 - **macOS 10.9:** o instalador chega à tela "Dados do jogo", e o seletor do próprio app mostra o progresso da cópia do CD.
-
-Esta versão substitui a 1.0.2 e traz também as novidades dela (sem corte de imagem em Macs sem Metal, como a Intel HD 4000).
 
 ### O que você precisa
 
@@ -111,12 +119,12 @@ As músicas vêm das faixas de áudio do CD (convertidas na cópia). Sem elas o 
 ### Instalação
 
 **Mac**
-1. Abra o `GTA1-1.0.5-macOS.pkg`. O pacote não é assinado: se o macOS recusar, clique com o botão direito e escolha **Abrir**, ou permita em **Ajustes do Sistema > Privacidade e Segurança**.
+1. Abra o `GTA1-1.0.6-macOS.pkg`. O pacote não é assinado: se o macOS recusar, clique com o botão direito e escolha **Abrir**, ou permita em **Ajustes do Sistema > Privacidade e Segurança**.
 2. Na tela **Dados do jogo**, escolha o **idioma** (Português do Brasil, ou English para o texto original) e o CD, a imagem ou a pasta de uma cópia instalada.
 3. O jogo vai para **Aplicativos**. Dados, músicas, ajustes e jogos salvos ficam em `~/Library/Application Support/Grand Theft Auto`.
 
 **Windows**
-1. Rode o `GTA1-1.0.5-Windows-Setup.exe`. O SmartScreen pode avisar de editor desconhecido: escolha **Mais informações > Executar assim mesmo**.
+1. Rode o `GTA1-1.0.6-Windows-Setup.exe`. O SmartScreen pode avisar de editor desconhecido: escolha **Mais informações > Executar assim mesmo**.
 2. Na primeira abertura, escolha o **idioma** (Português do Brasil, ou English para o texto original) e o CD, a imagem ou a pasta de uma cópia instalada; uma janela mostra o progresso da cópia.
 3. Tudo (dados do jogo, músicas, ajustes, jogos salvos) fica na própria pasta do jogo, como no original.
 
@@ -138,13 +146,13 @@ A maioria das opções está nos menus do jogo. Alguns ajustes ficam em `config/
 | `r_saturation` | `1.15` | Saturação (`1` as cores originais) |
 | `r_frameRate` | `1` | Taxa de quadros: `1` a do monitor, `2`..`4` metade, um terço, um quarto (também em Vídeo) |
 | `r_shadows` | `true` | Sombras sob carros e pedestres |
-| `r_frameGraph` | `false` | Mostra um gráfico de quadros (fps, quadros perdidos, tempo da GPU) |
+| `r_frameGraph` | `false` | Mostra um gráfico de quadros (fps, quadros perdidos, tempo da GPU; no jogo em rede, a latência); no jogo, **G** reduz o gráfico a só o fps |
 
 Em placas de vídeo mais antigas, escolha o perfil **Baixo** em Configurações de vídeo, ou baixe `r_multisample` para `2` ou `0` e desligue `r_texFiltering`: o jogo fica mais leve.
 
 ### Jogo em rede
 
-O jogo em rede está **implementado, mas ainda de forma precária**. Foi testado e funciona **entre Mac e Windows**, desde que todos usem **a mesma versão** (hoje, a 1.0.5): versões diferentes recusam a conexão. Ainda tem bugs.
+O jogo em rede funciona **entre Mac e Windows**, com até quatro jogadores, desde que todos usem **a mesma versão** (hoje, a 1.0.6): versões diferentes recusam a conexão. O host é a referência: cada máquina desenha na sua própria taxa de quadros, e quem tem lag só atrasa a si mesmo. Numa rede com fio fica bem mais estável que no Wi-Fi. Ainda pode ter bugs.
 
 ### Limitações conhecidas
 
@@ -230,15 +238,25 @@ Plus: 6,092 citations of original addresses across the port's code (1,818 differ
 
 ### Download
 
-Latest version: **1.0.5**, on the [Releases](https://github.com/bhsardinha/GTA1MacWin/releases/latest) page
+Latest version: **1.0.6**, on the [Releases](https://github.com/bhsardinha/GTA1MacWin/releases/latest) page
 
 | System | File |
 |---|---|
-| macOS 10.9 or later, Intel and Apple Silicon | [`GTA1-1.0.5-macOS.pkg`](https://github.com/bhsardinha/GTA1MacWin/releases/latest/download/GTA1-1.0.5-macOS.pkg) |
-| Windows 7 SP1 to 11, x64 and ARM64 | [`GTA1-1.0.5-Windows-Setup.exe`](https://github.com/bhsardinha/GTA1MacWin/releases/latest/download/GTA1-1.0.5-Windows-Setup.exe) (installer) |
-| Windows without installing | [`GTA1-1.0.5-Windows-x64.zip`](https://github.com/bhsardinha/GTA1MacWin/releases/latest/download/GTA1-1.0.5-Windows-x64.zip) or [`GTA1-1.0.5-Windows-ARM64.zip`](https://github.com/bhsardinha/GTA1MacWin/releases/latest/download/GTA1-1.0.5-Windows-ARM64.zip) (unpack anywhere and run `gta.exe`) |
+| macOS 10.9 or later, Intel and Apple Silicon | [`GTA1-1.0.6-macOS.pkg`](https://github.com/bhsardinha/GTA1MacWin/releases/latest/download/GTA1-1.0.6-macOS.pkg) |
+| Windows 7 SP1 to 11, x64 and ARM64 | [`GTA1-1.0.6-Windows-Setup.exe`](https://github.com/bhsardinha/GTA1MacWin/releases/latest/download/GTA1-1.0.6-Windows-Setup.exe) (installer) |
+| Windows without installing | [`GTA1-1.0.6-Windows-x64.zip`](https://github.com/bhsardinha/GTA1MacWin/releases/latest/download/GTA1-1.0.6-Windows-x64.zip) or [`GTA1-1.0.6-Windows-ARM64.zip`](https://github.com/bhsardinha/GTA1MacWin/releases/latest/download/GTA1-1.0.6-Windows-ARM64.zip) (unpack anywhere and run `gta.exe`) |
 
-**What's new in 1.0.5**
+**What's new in 1.0.6**
+
+- **The network game rebuilt:** one clock for every machine, with the host as the reference. Each computer draws at its own frame rate (180 fps on one, 60 on another) without waiting for the others; a lagging player only lags themselves and jumps back in place when they recover. Played for a long time with three machines, Mac and Windows.
+- **A lobby:** Create game, Find games and Join by address; the games on the network show up live, and the room lists each player's system, latency and version and the host's rules.
+- **A dropped connection no longer freezes the game:** after 1 second a "Waiting for…" or "no signal" message shows; at 8 seconds the player is dropped and the others play on.
+- **Worlds that stay the same:** several sync fixes between Mac and Windows, including a second game without quitting.
+- **Sound in a network game:** each machine hears the world from its own player (the guests' engines and tyres play again).
+- **A network graph** with each player's real latency; **G** shrinks the frame graph to the fps alone.
+- The keypad's Enter works as Enter; no mouse pointer over the game in fullscreen; the version shows in the main menu's corner.
+
+This version replaces 1.0.5 and also brings its changes:
 
 - **Frame rate** in place of VSync: the screen's own (default) or a half, third or quarter of it, never tearing; the camera's glide is smooth again on old Macs and on 144/180 Hz monitors.
 - **A reorganised options menu:** Video settings (with Low, Medium and High presets), Audio settings, Language (switches at once), Text speed, HUD size and Extras; leaving with changes asks whether to save. Multiplayer has its own submenu.
@@ -249,8 +267,6 @@ Latest version: **1.0.5**, on the [Releases](https://github.com/bhsardinha/GTA1M
 - **Camera and respawn:** drowning or getting busted keeps the camera in the right place, and the hospital or station is the one nearest to where it happened.
 - The player is no longer drawn over the car the first time they get in; a body lies on top of its blood pool.
 - **macOS 10.9:** the installer reaches the "Game data" screen, and the app's own picker shows the CD copy's progress.
-
-This version replaces 1.0.2 and also brings its changes (no tearing on Macs without Metal, such as the Intel HD 4000).
 
 ### What you need
 
@@ -264,12 +280,12 @@ The music comes from the CD's audio tracks (converted during the copy). Without 
 ### Installing
 
 **Mac**
-1. Open `GTA1-1.0.5-macOS.pkg`. The package is not signed: if macOS refuses to open it, right-click it and choose **Open**, or allow it under **System Settings > Privacy & Security**.
+1. Open `GTA1-1.0.6-macOS.pkg`. The package is not signed: if macOS refuses to open it, right-click it and choose **Open**, or allow it under **System Settings > Privacy & Security**.
 2. On the **Game data** screen, choose the **language** (English for the original text, or Brazilian Portuguese) and the CD, its image or an installed copy's folder.
 3. The game goes to **Applications**. Your data, music, settings and saves live in `~/Library/Application Support/Grand Theft Auto`.
 
 **Windows**
-1. Run `GTA1-1.0.5-Windows-Setup.exe`. Windows SmartScreen may warn about an unknown publisher: choose **More info > Run anyway**.
+1. Run `GTA1-1.0.6-Windows-Setup.exe`. Windows SmartScreen may warn about an unknown publisher: choose **More info > Run anyway**.
 2. On the first launch, choose the **language** (English for the original text, or Brazilian Portuguese) and the CD, its image or an installed copy's folder; a progress window shows the copy.
 3. Everything (game data, music, settings, saves) stays in the game's own folder, as with the original.
 
@@ -291,13 +307,13 @@ Most options are in the game's own menus. A few are in `config/sys_config.json` 
 | `r_saturation` | `1.15` | Picture saturation (`1` the original's colours) |
 | `r_frameRate` | `1` | Frame rate: `1` the screen's, `2`..`4` a half, third, quarter of it (also in Video) |
 | `r_shadows` | `true` | Shadows under cars and pedestrians |
-| `r_frameGraph` | `false` | Show a frame-time graph (fps, dropped frames, GPU time) |
+| `r_frameGraph` | `false` | Show a frame-time graph (fps, dropped frames, GPU time); in a game, **G** shrinks the graph to the fps alone |
 
 On older graphics chips, choose the **Low** preset in Video settings, or lower `r_multisample` to `2` or `0` and turn `r_texFiltering` off: the game gets lighter.
 
 ### Network game
 
-The network game is **implemented, but still rough**. It has been tested and works **between Mac and Windows**, as long as everyone runs **the same version** (currently 1.0.5): different versions refuse to connect. It still has bugs.
+The network game works **between Mac and Windows**, with up to four players, as long as everyone runs **the same version** (currently 1.0.6): different versions refuse to connect. The host is the reference: each machine draws at its own frame rate, and a lagging player only lags themselves. A wired network is much steadier than Wi-Fi. It may still have bugs.
 
 ### Known limits
 
